@@ -10,8 +10,8 @@ export const SITE = {
   instagram: 'https://www.instagram.com/691.pt/',
   review: 'https://g.page/r/CZWOHn4SgRvMECE/review',
   complaints: 'https://www.livroreclamacoes.pt/Inicio/',
-  updated: '2026-10-04',
-  year: 2026
+  updated: '2027-01-01',
+  year: 2027
 }
 
 // Rotas por idioma. `dest` = páginas de destino.
