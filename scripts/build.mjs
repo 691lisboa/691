@@ -259,7 +259,7 @@ function legalPage(lang) {
 <section class="doc-card" id="${anchors.comp}"><h2>${esc(L.complaintsTitle)}</h2><p>${esc(L.complaintsIntro)}</p><p><a href="${SITE.complaints}" target="_blank" rel="noopener">${esc(L.complaintsLink)}<span class="sr-only">${externalHint(lang)}</span></a></p><p>${esc(L.complaintsLawText)} <a href="https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34431675" target="_blank" rel="noopener">${esc(L.complaintsLawLink)}<span class="sr-only">${externalHint(lang)}</span></a>.</p></section>
 <div class="doc-card"><h2>${esc(L.ralTitle)}</h2><p>${esc(L.ralText)}</p><p><a href="https://www.centroarbitragemlisboa.pt/" target="_blank" rel="noopener">${esc(L.ralLink)}<span class="sr-only">${externalHint(lang)}</span></a></p><p class="small">${esc(L.ralNote)}</p></div>
 <div class="doc-card"><h2>${esc(L.contactsTitle)}</h2><p><a href="tel:${SITE.phone}">${SITE.phoneDisplay}</a><br>${esc(L.mobileCall)}</p></div>
-<p class="muted-foot">© 2026 691 Lisboa · José Alfredo Mendes Fernandes · ${esc(L.licenseLabel)} 132815</p></div></div>`
+<p class="muted-foot">© 2027 691 Lisboa · José Alfredo Mendes Fernandes · ${esc(L.licenseLabel)} 132815</p></div></div>`
   return layout(lang, key, { title: L.pageTitle, desc: L.meta, body, robots: 'noindex,follow', ogKey: 'home' })
 }
 
